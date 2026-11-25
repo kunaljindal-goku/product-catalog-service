@@ -14,8 +14,8 @@ public class GroqClient {
     private final RestClient restClient;
 
     public GroqClient(RestClient.Builder builder,
-                      @Value("${groq.url}") String url,
-                      @Value("${groq.api-key}") String apiKey) {
+                      @Value("${groq.url}:sample") String url,
+                      @Value("${groq.api-key}:sample") String apiKey) {
         this.restClient = builder.baseUrl(url)
                 .defaultHeaders(headers -> headers.setBearerAuth(apiKey))
                 .build();
